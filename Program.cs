@@ -30,3 +30,7 @@ foreach (var gioco in giochiOrdinatiByTipoAsc)
 {
     Console.WriteLine(gioco.ToString());
 }
+
+List<int> prezzi = new List<int>() { 50, 20, 60, 30 };
+var prezzoMedio = prezzi.Average(x => x);
+Console.WriteLine(prezzoMedio);
