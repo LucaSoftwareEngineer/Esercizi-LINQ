@@ -11,3 +11,11 @@ List<Gioco> giochi = new List<Gioco>()
     new Gioco { Titolo = "Forza Horizon 5", Tipo = "Corse" },
     new Gioco { Titolo = "Dark Souls III", Tipo = "Action RPG" }
 };
+
+var titoli = giochi.Select(gioco => gioco.Titolo);
+var giochiRpg = giochi.Where(gioco => gioco.Tipo == "Action RPG");
+
+foreach (var gioco in giochiRpg)
+{
+    Console.WriteLine(gioco.ToString());
+}
