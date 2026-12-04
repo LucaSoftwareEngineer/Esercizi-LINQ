@@ -8,5 +8,9 @@ namespace Esercizi_LINQ
     {
         public string Titolo { get; set; } = string.Empty;
         public string Tipo { get; set; } = string.Empty;
+        public override string ToString()
+        {
+            return $"{Titolo} - {Tipo}";
+        }
     }
 }
