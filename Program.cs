@@ -22,3 +22,11 @@ foreach (var gioco in giochiRpg)
 {
     Console.WriteLine(gioco.ToString());
 }
+
+var giochiOrdinatiByTipoAsc = giochi.OrderBy(gioco => gioco.Tipo);
+var giochiOrdinatiByTipoDesc = giochi.OrderByDescending(gioco => gioco.Tipo);
+
+foreach (var gioco in giochiOrdinatiByTipoAsc)
+{
+    Console.WriteLine(gioco.ToString());
+}
