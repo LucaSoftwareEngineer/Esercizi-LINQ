@@ -14,6 +14,9 @@ List<Gioco> giochi = new List<Gioco>()
 
 var titoli = giochi.Select(gioco => gioco.Titolo);
 var giochiRpg = giochi.Where(gioco => gioco.Tipo == "Action RPG");
+var esitonoGiochiSport = giochi.Any(gioco => gioco.Tipo == "Sport");
+
+Console.WriteLine(esitonoGiochiSport);
 
 foreach (var gioco in giochiRpg)
 {
