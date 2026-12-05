@@ -5,6 +5,7 @@ using System.Text;
 
 namespace Esercizi_LINQ.LivelloBase
 {
+    //esercizio: ottieni solo la lista dei nomi di tutti gli studenti.
     public class ListaStudenti
     {
         public ListaStudenti() {
