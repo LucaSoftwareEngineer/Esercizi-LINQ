@@ -20,7 +20,7 @@ namespace Esercizi_LINQ.Singleton
             new(7, "Elena", 22, "Fisica", 30.0),
         };
 
-        public StudentiSingleton GetSingleton()
+        public static StudentiSingleton GetSingleton()
         {
             if (instance == null)
                 instance = new StudentiSingleton();

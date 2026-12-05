@@ -17,7 +17,7 @@ namespace Esercizi_LINQ.Singleton
             new("Chimica", "Neri"),
         };
 
-        public CorsiSingleton GetSingleton()
+        public static CorsiSingleton GetSingleton()
         {
             if (instance == null)
                 instance = new CorsiSingleton();
