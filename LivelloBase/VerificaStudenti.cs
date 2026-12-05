@@ -25,6 +25,9 @@ namespace Esercizi_LINQ.LivelloBase
             bool existSara = studenti.Exists(s => s.Nome == "Sara");
 
             Console.WriteLine(existSara);
+
+            bool containSara = studenti.Select(s => s.Nome).Contains("Sara");
+            Console.WriteLine(containSara);
         }
     }
 }
