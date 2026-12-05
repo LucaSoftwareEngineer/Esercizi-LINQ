@@ -1,1 +1,3 @@
-﻿using Esercizi_LINQ;
+﻿using Esercizi_LINQ.LivelloBase;
+
+new MaggioreDi27();
