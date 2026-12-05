@@ -2,4 +2,5 @@
 
 //new MaggioreDi27();
 //new ListaStudenti();
-new OrdinaStudenti();
+//new OrdinaStudenti();
+new TrovaPrimo();
