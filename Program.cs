@@ -34,3 +34,9 @@ foreach (var gioco in giochiOrdinatiByTipoAsc)
 List<int> prezzi = new List<int>() { 50, 20, 60, 30 };
 var prezzoMedio = prezzi.Average(x => x);
 Console.WriteLine(prezzoMedio);
+
+var prezzoMax = prezzi.Max(x => x);
+Console.WriteLine(prezzoMax);
+
+var prezzoMin = prezzi.Min(x => x);
+Console.WriteLine(prezzoMin);
